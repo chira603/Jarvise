@@ -65,9 +65,3 @@ Questions are sent from your browser to the free AI service (text.pollinations.a
 Wikipedia search has no live news; use Tavily or a provider with browsing for current events. Voice quality and Hindi/Gujarati support depend on your browser and OS (Chrome/Edge work best).
 
 Free AI services are shared and can be slow, change limits or disappear without notice, and quality is lower than paid models. Check important facts. For the most reliable and fastest answers, add your own free Groq or OpenRouter key in Settings.
-
-## Short answers + highlighted text
-- **No API key needed.** JARVIS uses the free AI services by default and they follow the same short-answer rules.
-- Every question is sent with strict rules: **one bold direct-answer line, then only the most relevant short points**. Token limits keep replies short in every mode, and the app also trims any reply that is too long (word limit per mode, no source lists, no extra headings), even if a free AI ignores the rules.
-- The answer is always shown as text too (chat and voice mode): the direct answer sits in a glowing highlight card, key words are highlighted and points are shown as neat cards. In voice mode the same text appears under the animation while JARVIS speaks.
-- Optional: you can still add your own OpenAI/Groq key in Settings for better quality. Never put a key inside the code files or upload it to GitHub.

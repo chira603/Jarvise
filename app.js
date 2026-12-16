@@ -214,7 +214,7 @@ function renderVoiceStage() {
   if (S.listening) ai = ''
   const clip = (t, n) => (t.length > n ? '…' + t.slice(t.length - n) : t)
   $('#vsYou', st).textContent = you ? 'You: ' + clip(you, 160) : ''
-  $('#vsAi', st).innerHTML = ai ? `<div class="md">${md(ai.replace(/\s*\[\d{1,2}\]/g, ''), null)}</div>` : ''
+  const aiPlain = plain(ai || ''); $('#vsAi', st).textContent = aiPlain ? clip(aiPlain, 420) : ''
   $('#vsMic', st).innerHTML = icon('mic', 22); $('#vsMic', st).classList.toggle('live', S.listening); $('#vsMic', st).setAttribute('aria-label', S.listening ? 'Stop listening' : 'Speak')
   $('#vsStop', st).innerHTML = icon('stop', 20); $('#vsStop', st).style.visibility = S.speaking ? 'visible' : 'hidden'
 }
